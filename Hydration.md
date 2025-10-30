@@ -4,7 +4,7 @@ _Note: blocks just use the `WhenFilled` field of the `waterTightContainerProps` 
 <br/>
 <br/>
 ## With Attributes
-Inside of the attributes you simple have to define a `hydration` field with a integer value (for example `"attributes": { "hydration": 10 }`)
+Inside of the attributes you simple have to define a `hydration` field with a `integer` value (for example `"attributes": { "hydration": 10 }`)
 <br/>
 <br/>
 ## With Code
