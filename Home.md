@@ -1,0 +1,3 @@
+Welcome to the HydrateOrDiedrate wiki!
+
+This page place intended for other mod developers who want to know how to hook into HydrateOrDiedrate's systems. For gameplay information please refer to the in-game handbook or seek help on the [HydrateOrDiedrate thread](https://discord.com/channels/302152934249070593/1254548845371719801) on the [official VintageStory discord](https://discord.com/invite/vintagestory).
