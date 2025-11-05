@@ -3,8 +3,12 @@ Hydration can be assigned both through attributes as by assigning a handler for 
 _Note: blocks just use the `WhenFilled` field of the `waterTightContainerProps` attribute to find out what liquid `Item` it would turn into_
 <br/>
 <br/>
+
 ## With Attributes
 Inside of the attributes you simple have to define a `hydration` field with a `integer` value (for example `"attributes": { "hydration": 10 }`)
+<br/>
+<br/>
+$${\color{red}\text{Warning: This is a top level attribute, do not try to put this inside the nutrient properties!}}$$
 <br/>
 <br/>
 ## With Code
