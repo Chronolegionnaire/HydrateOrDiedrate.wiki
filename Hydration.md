@@ -15,7 +15,7 @@ $${\color{red}\text{Warning: This is a top level attribute, do not try to put th
 In the event that you have an `Item` which should have a different `hydration` depending on `ItemStack` attributes you can make use of [`HydrationManager.RegisterHydrationEvaluator`](https://github.com/Chronolegionnaire/HydrateOrDiedrate/blob/master/HydrateOrDiedrate/src/Hydration/HydrationManager.cs#L13) to define custom logic which will be used for calculating the hydration.
 <br/>
 ### Example
-Imagine we want to make a `specialwater` that has a custom `WaterQuality` attribute that decides how good the water is you could do something like this:
+Imagine we want to make a `specialwater` that has a custom `WaterQuality` attribute that decides how good the water is. You could do something like this:
 ```csharp
 const float WaterQualityHydrationRatio = 5;
 
