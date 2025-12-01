@@ -1,4 +1,4 @@
-Hydration can be assigned both through attributes as by assigning a handler for it, the latter being useful if you require mutating the hydration based on `ItemStack` attributes.
+Hydration can be assigned both through attributes and by assigning a handler for it, the latter being useful if you require mutating the hydration based on `ItemStack` attributes.
 
 _Note: blocks just use the `WhenFilled` field of the `waterTightContainerProps` attribute to find out what liquid `Item` it would turn into_
 <br/>
