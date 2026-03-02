@@ -21,4 +21,4 @@ Lets say you want to make a trait that makes the player not need to drink, well 
 }
 ```
 
-**_Note: Realistically you might want to do something like -100 instead to prevent other traits that increase this value from interfering_**
+**_Note: Realistically you might want to do something like -100 instead to prevent other traits that increase this value from interfering (HoD clamps the final result so it never actually becomes negative)_**
