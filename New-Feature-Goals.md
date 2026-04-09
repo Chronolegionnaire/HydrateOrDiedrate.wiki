@@ -1,4 +1,4 @@
-Just wanted to write these down in the wiki so they don't get lost to the ether.
+Just wanted to write these down in the wiki so they don't get lost to the ether. (we should do issue trackers in the future for these goals though)
 
 New Features:
 
