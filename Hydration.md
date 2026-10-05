@@ -12,7 +12,7 @@ $${\color{red}\text{Warning: This is a top level attribute, do not try to put th
 <br/>
 <br/>
 ## With dedicated patch file
-You can add your own dedicated [hod.addblockhydration.json](https://github.com/Chronolegionnaire/HydrateOrDiedrate/blob/master/HydrateOrDiedrate/assets/hydrateordiedrate/config/hod.addblockhydration.json) and [hod.additemhydration.json](https://github.com/Chronolegionnaire/HydrateOrDiedrate/blob/master/HydrateOrDiedrate/assets/hydrateordiedrate/config/hod.additemhydration.json) file in the same location as HoD and it will merge those.
+You can add your own dedicated [hod.addblockhydration.json](https://github.com/Chronolegionnaire/HydrateOrDiedrate/blob/master/HydrateOrDiedrate/assets/hydrateordiedrate/config/hod.addblockhydration.json) and [hod.additemhydration.json](https://github.com/Chronolegionnaire/HydrateOrDiedrate/blob/master/HydrateOrDiedrate/assets/hydrateordiedrate/config/hod.additemhydration.json) file in your own domain and HoD will merge it in.
 
 _Note: BlockHydration does not refer to drinking from a block, it simply refers the collectible being a block. Drinking from blocks simply looks at what liquid a container would get filled with on interaction_
 <br/>
